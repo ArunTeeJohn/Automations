@@ -1,0 +1,10 @@
+{
+  "max_idle_seconds": 7200,
+  "check_interval": 20,
+  "whitelist": [
+    "Terminal",
+    "Code",
+    "Edge",
+    "Safari"
+  ]
+}
